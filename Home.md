@@ -32,3 +32,6 @@ token. These credentials then can be used by the 3rd party application to make c
 
 ### Canonical webroot
 Canonical webroot, in case there are multiple, for Collabora to use. Provide the one with least restrictions. Eg: Use non-shibbolized webroot if this instance is accessed by both shibbolized and non-shibbolized webroots. You can ignore this setting if only one webroot is used to access this instance.
+
+### Use Menu option
+When enabled (default) there is a menu item called **Office** in the top left menu of ownCloud user interface. This Office menu invokes a special _Recent files_ view, where the recently opened office documents are listed. When the **Use Menu option** is disabled, this **Office** menu will not be displayed. 
